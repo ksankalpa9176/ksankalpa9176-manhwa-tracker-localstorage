@@ -1,5 +1,27 @@
 [
   {
+    "id": "onimusha-way-of-the-sword",
+    "title": "Onimusha: Way of the Sword",
+    "series_url": "https://arenascan.com/manga/onimusha-way-of-the-sword/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/676069a2b544.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/onimusha-way-of-the-sword-chapter-8/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-29T01:01:48Z"
+  },
+  {
+    "id": "my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth",
+    "title": "My Childhood Friend Called Me a Man of Convenience Behind My Back, I Want to Reset My Favor and Live a Normal Youth.",
+    "series_url": "https://arenascan.com/manga/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/c932edeb7ece.webp",
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth-chapter-6/",
+    "total_chapters": 6,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
     "id": "yamagami-sama-to-okiniiri",
     "title": "Yamagami-sama to Okiniiri",
     "series_url": "https://arenascan.com/manga/yamagami-sama-to-okiniiri/",
@@ -11,13 +33,13 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth",
-    "title": "My Childhood Friend Called Me a Man of Convenience Behind My Back, I Want to Reset My Favor and Live a Normal Youth.",
-    "series_url": "https://arenascan.com/manga/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/c932edeb7ece.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth-chapter-5/",
+    "id": "first-snow",
+    "title": "First Snow",
+    "series_url": "https://arenascan.com/manga/first-snow/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-4/",
     "total_chapters": 5,
     "first_seen": "2026-11-28T16:37:18Z"
   },
@@ -63,17 +85,6 @@
     "latest_chapter_title": "Chapter 9",
     "latest_chapter_url": "https://arenascan.com/the-coachman-and-the-young-lady-chapter-9/",
     "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "first-snow",
-    "title": "First Snow",
-    "series_url": "https://arenascan.com/manga/first-snow/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
-    "latest_chapter": 1.0,
-    "latest_chapter_title": "Chapter 1",
-    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-1/",
-    "total_chapters": 2,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -220,6 +231,28 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal",
+    "title": "My Necromancer Skills Cost Lifespan? Too Bad I’m Immortal!",
+    "series_url": "https://arenascan.com/manga/my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a076a689f9b8.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
+    "id": "the-invincible-returnee",
+    "title": "The Invincible Returnee",
+    "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/25b31b9fbdd3.webp",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/the-invincible-returnee-chapter-4/",
+    "total_chapters": 4,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "everyone-s-job-transfer-shadow-lord-i-m-invincible-you-can-do-whatever-you-want",
     "title": "Everyone’s job transfer: Shadow Lord, I’m invincible, you can do whatever you want",
     "series_url": "https://arenascan.com/manga/everyone-s-job-transfer-shadow-lord-i-m-invincible-you-can-do-whatever-you-want/",
@@ -239,17 +272,6 @@
     "latest_chapter_title": "Chapter 6",
     "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-6/",
     "total_chapters": 7,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal",
-    "title": "My Necromancer Skills Cost Lifespan? Too Bad I’m Immortal!",
-    "series_url": "https://arenascan.com/manga/my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a076a689f9b8.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/my-necromancer-skills-cost-lifespan-too-bad-i-m-immortal-chapter-6/",
-    "total_chapters": 6,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -294,17 +316,6 @@
     "latest_chapter_title": "Chapter 4",
     "latest_chapter_url": "https://arenascan.com/kicked-out-of-residency-i-became-a-medical-legend-chapter-4/",
     "total_chapters": 5,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "the-invincible-returnee",
-    "title": "The Invincible Returnee",
-    "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/25b31b9fbdd3.webp",
-    "latest_chapter": 3.0,
-    "latest_chapter_title": "Chapter 3",
-    "latest_chapter_url": "https://arenascan.com/the-invincible-returnee-chapter-3/",
-    "total_chapters": 3,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
