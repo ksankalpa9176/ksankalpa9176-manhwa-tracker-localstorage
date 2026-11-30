@@ -1,5 +1,16 @@
 [
   {
+    "id": "hoyeonjigi",
+    "title": "Hoyeonjigi",
+    "series_url": "https://arenascan.com/manga/hoyeonjigi/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/d85cb215ce40.webp",
+    "latest_chapter": 2.0,
+    "latest_chapter_title": "Chapter 2",
+    "latest_chapter_url": "https://arenascan.com/hoyeonjigi-chapter-2/",
+    "total_chapters": 3,
+    "first_seen": "2026-11-30T20:48:11Z"
+  },
+  {
     "id": "onimusha-way-of-the-sword",
     "title": "Onimusha: Way of the Sword",
     "series_url": "https://arenascan.com/manga/onimusha-way-of-the-sword/",
@@ -11,36 +22,14 @@
     "first_seen": "2026-11-29T01:01:48Z"
   },
   {
-    "id": "terror-at-three-kingdoms-peace-high",
-    "title": "Terror at Three Kingdoms Peace High",
-    "series_url": "https://arenascan.com/manga/terror-at-three-kingdoms-peace-high/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/da5a4a8e81e8cca4e66f02dc5f3fed500fa06145@280.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/terror-at-three-kingdoms-peace-high-chapter-7/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "iltasampi",
-    "title": "Iltasampi",
-    "series_url": "https://arenascan.com/manga/iltasampi/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/86121ef956c6.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/iltasampi-chapter-8/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth",
-    "title": "My Childhood Friend Called Me a Man of Convenience Behind My Back, I Want to Reset My Favor and Live a Normal Youth.",
-    "series_url": "https://arenascan.com/manga/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/c932edeb7ece.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth-chapter-6/",
-    "total_chapters": 6,
+    "id": "first-snow",
+    "title": "First Snow",
+    "series_url": "https://arenascan.com/manga/first-snow/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-4/",
+    "total_chapters": 5,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -55,14 +44,25 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "first-snow",
-    "title": "First Snow",
-    "series_url": "https://arenascan.com/manga/first-snow/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-4/",
-    "total_chapters": 5,
+    "id": "terror-at-three-kingdoms-peace-high",
+    "title": "Terror at Three Kingdoms Peace High",
+    "series_url": "https://arenascan.com/manga/terror-at-three-kingdoms-peace-high/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/da5a4a8e81e8cca4e66f02dc5f3fed500fa06145@280.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/terror-at-three-kingdoms-peace-high-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
+    "id": "my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth",
+    "title": "My Childhood Friend Called Me a Man of Convenience Behind My Back, I Want to Reset My Favor and Live a Normal Youth.",
+    "series_url": "https://arenascan.com/manga/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/c932edeb7ece.webp",
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth-chapter-6/",
+    "total_chapters": 6,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -231,6 +231,17 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "kicked-out-of-residency-i-became-a-medical-legend",
+    "title": "Kicked Out of Residency, I Became a Medical Legend",
+    "series_url": "https://arenascan.com/manga/kicked-out-of-residency-i-became-a-medical-legend/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/28ef66839011.webp",
+    "latest_chapter": 5.0,
+    "latest_chapter_title": "Chapter 5",
+    "latest_chapter_url": "https://arenascan.com/kicked-out-of-residency-i-became-a-medical-legend-chapter-5/",
+    "total_chapters": 6,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "your-garden",
     "title": "Your Garden",
     "series_url": "https://arenascan.com/manga/your-garden/",
@@ -297,17 +308,6 @@
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
-    "id": "the-heavenly-demon-smashes-the-tower",
-    "title": "The Heavenly Demon Smashes the Tower",
-    "series_url": "https://arenascan.com/manga/the-heavenly-demon-smashes-the-tower/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/833fe129045a.webp",
-    "latest_chapter": 1.0,
-    "latest_chapter_title": "Chapter 1",
-    "latest_chapter_url": "https://arenascan.com/the-heavenly-demon-smashes-the-tower-chapter-1/",
-    "total_chapters": 3,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
     "id": "hold-on",
     "title": "Hold On",
     "series_url": "https://arenascan.com/manga/hold-on/",
@@ -316,17 +316,6 @@
     "latest_chapter_title": "Chapter 1",
     "latest_chapter_url": "https://arenascan.com/hold-on-chapter-1/",
     "total_chapters": 2,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "kicked-out-of-residency-i-became-a-medical-legend",
-    "title": "Kicked Out of Residency, I Became a Medical Legend",
-    "series_url": "https://arenascan.com/manga/kicked-out-of-residency-i-became-a-medical-legend/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/28ef66839011.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/kicked-out-of-residency-i-became-a-medical-legend-chapter-4/",
-    "total_chapters": 5,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
