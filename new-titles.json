@@ -22,14 +22,14 @@
     "first_seen": "2026-11-29T01:01:48Z"
   },
   {
-    "id": "first-snow",
-    "title": "First Snow",
-    "series_url": "https://arenascan.com/manga/first-snow/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-4/",
-    "total_chapters": 5,
+    "id": "operation-seduction",
+    "title": "Operation Seduction",
+    "series_url": "https://arenascan.com/manga/operation-seduction/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/03c58b1f82e8.webp",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/operation-seduction-chapter-9/",
+    "total_chapters": 9,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -44,6 +44,28 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "brother-qualification",
+    "title": "Brother Qualification",
+    "series_url": "https://arenascan.com/manga/brother-qualification/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/496b11f796e1.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/brother-qualification-chapter-8/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
+    "id": "invincible-mumu",
+    "title": "Invincible Mumu",
+    "series_url": "https://arenascan.com/manga/invincible-mumu/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/419a3eafd8e34339fc10d4d87be24412f23d7889@280.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/invincible-mumu-chapter-8/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
     "id": "terror-at-three-kingdoms-peace-high",
     "title": "Terror at Three Kingdoms Peace High",
     "series_url": "https://arenascan.com/manga/terror-at-three-kingdoms-peace-high/",
@@ -52,6 +74,17 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/terror-at-three-kingdoms-peace-high-chapter-7/",
     "total_chapters": 7,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
+    "id": "first-snow",
+    "title": "First Snow",
+    "series_url": "https://arenascan.com/manga/first-snow/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2c5851ca804b.webp",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/first-snow-chapter-4/",
+    "total_chapters": 5,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -110,28 +143,6 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "invincible-mumu",
-    "title": "Invincible Mumu",
-    "series_url": "https://arenascan.com/manga/invincible-mumu/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/419a3eafd8e34339fc10d4d87be24412f23d7889@280.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/invincible-mumu-chapter-7/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "operation-seduction",
-    "title": "Operation Seduction",
-    "series_url": "https://arenascan.com/manga/operation-seduction/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/03c58b1f82e8.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/operation-seduction-chapter-8/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
     "id": "my-butler-is-a-mafioso",
     "title": "My Butler Is a Mafioso",
     "series_url": "https://arenascan.com/manga/my-butler-is-a-mafioso/",
@@ -150,17 +161,6 @@
     "latest_chapter": 6.0,
     "latest_chapter_title": "Chapter 6",
     "latest_chapter_url": "https://arenascan.com/my-snake-like-bias-is-obsessed-with-me-chapter-6/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "brother-qualification",
-    "title": "Brother Qualification",
-    "series_url": "https://arenascan.com/manga/brother-qualification/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/496b11f796e1.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/brother-qualification-chapter-7/",
     "total_chapters": 7,
     "first_seen": "2026-11-28T16:37:18Z"
   },
@@ -231,6 +231,28 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes",
+    "title": "The Legendary Eye Master! I Create the Heavens and Earth with My Own Eyes",
+    "series_url": "https://arenascan.com/manga/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0b7bf066c296.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
+    "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
+    "title": "Online Game: Divine Knight, Is Destroying Stars with Your Bare Hands Really That Hard?",
+    "series_url": "https://arenascan.com/manga/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/48aa9e9660373396a401cdc15190960fab90cf7c@280.webp",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard-chapter-4/",
+    "total_chapters": 4,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "kicked-out-of-residency-i-became-a-medical-legend",
     "title": "Kicked Out of Residency, I Became a Medical Legend",
     "series_url": "https://arenascan.com/manga/kicked-out-of-residency-i-became-a-medical-legend/",
@@ -286,17 +308,6 @@
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
-    "id": "the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes",
-    "title": "The Legendary Eye Master! I Create the Heavens and Earth with My Own Eyes",
-    "series_url": "https://arenascan.com/manga/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0b7bf066c296.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-6/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
     "id": "all-my-summons-have-sss-level-talents",
     "title": "All my summons have SSS-level talents",
     "series_url": "https://arenascan.com/manga/all-my-summons-have-sss-level-talents/",
@@ -316,17 +327,6 @@
     "latest_chapter_title": "Chapter 1",
     "latest_chapter_url": "https://arenascan.com/hold-on-chapter-1/",
     "total_chapters": 2,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
-    "title": "Online Game: Divine Knight, Is Destroying Stars with Your Bare Hands Really That Hard?",
-    "series_url": "https://arenascan.com/manga/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/48aa9e9660373396a401cdc15190960fab90cf7c@280.webp",
-    "latest_chapter": 3.0,
-    "latest_chapter_title": "Chapter 3",
-    "latest_chapter_url": "https://arenascan.com/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard-chapter-3/",
-    "total_chapters": 3,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -506,6 +506,17 @@
     "first_seen": "2026-11-06T18:52:09Z"
   },
   {
+    "id": "another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts",
+    "title": "Another world invasion, I’m busy collecting monsters and signing contracts",
+    "series_url": "https://arenascan.com/manga/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a58c8d33142d.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-11-03T01:59:07Z"
+  },
+  {
     "id": "my-artifact-stats-stack-infinitely",
     "title": "My Artifact Stats Stack Infinitely",
     "series_url": "https://arenascan.com/manga/my-artifact-stats-stack-infinitely/",
@@ -547,17 +558,6 @@
     "latest_chapter_title": "Chapter 8",
     "latest_chapter_url": "https://arenascan.com/the-wizard-s-notes-chapter-8/",
     "total_chapters": 8,
-    "first_seen": "2026-11-03T01:59:07Z"
-  },
-  {
-    "id": "another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts",
-    "title": "Another world invasion, I’m busy collecting monsters and signing contracts",
-    "series_url": "https://arenascan.com/manga/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a58c8d33142d.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts-chapter-6/",
-    "total_chapters": 6,
     "first_seen": "2026-11-03T01:59:07Z"
   },
   {
