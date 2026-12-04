@@ -1,5 +1,16 @@
 [
   {
+    "id": "in-her-eyes",
+    "title": "In Her Eyes",
+    "series_url": "https://arenascan.com/manga/in-her-eyes/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e3c23f9bf50d.webp",
+    "latest_chapter": 3.0,
+    "latest_chapter_title": "Chapter 3",
+    "latest_chapter_url": "https://arenascan.com/in-her-eyes-chapter-3/",
+    "total_chapters": 4,
+    "first_seen": "2026-12-04T20:17:25Z"
+  },
+  {
     "id": "nine-star-hegemon-body-technique",
     "title": "Nine-Star Hegemon Body Technique",
     "series_url": "https://arenascan.com/manga/nine-star-hegemon-body-technique/",
@@ -297,6 +308,17 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "kicked-out-of-residency-i-became-a-medical-legend",
+    "title": "Kicked Out of Residency, I Became a Medical Legend",
+    "series_url": "https://arenascan.com/manga/kicked-out-of-residency-i-became-a-medical-legend/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/28ef66839011.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/kicked-out-of-residency-i-became-a-medical-legend-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
     "title": "Online Game: Divine Knight, Is Destroying Stars with Your Bare Hands Really That Hard?",
     "series_url": "https://arenascan.com/manga/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard/",
@@ -338,17 +360,6 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-7/",
     "total_chapters": 8,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "kicked-out-of-residency-i-became-a-medical-legend",
-    "title": "Kicked Out of Residency, I Became a Medical Legend",
-    "series_url": "https://arenascan.com/manga/kicked-out-of-residency-i-became-a-medical-legend/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/28ef66839011.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/kicked-out-of-residency-i-became-a-medical-legend-chapter-5/",
-    "total_chapters": 6,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
