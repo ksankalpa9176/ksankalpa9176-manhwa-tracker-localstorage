@@ -15,10 +15,10 @@
     "title": "In Her Eyes",
     "series_url": "https://arenascan.com/manga/in-her-eyes/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e3c23f9bf50d.webp",
-    "latest_chapter": 3.0,
-    "latest_chapter_title": "Chapter 3",
-    "latest_chapter_url": "https://arenascan.com/in-her-eyes-chapter-3/",
-    "total_chapters": 4,
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/in-her-eyes-chapter-4/",
+    "total_chapters": 5,
     "first_seen": "2026-12-04T20:17:25Z"
   },
   {
@@ -297,6 +297,17 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "your-garden",
+    "title": "Your Garden",
+    "series_url": "https://arenascan.com/manga/your-garden/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/i541252.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/your-garden-chapter-8/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "the-invincible-returnee",
     "title": "The Invincible Returnee",
     "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
@@ -359,17 +370,6 @@
     "latest_chapter": 7.0,
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-7/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "your-garden",
-    "title": "Your Garden",
-    "series_url": "https://arenascan.com/manga/your-garden/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/i541252.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/your-garden-chapter-8/",
     "total_chapters": 8,
     "first_seen": "2026-11-27T23:54:21Z"
   },
@@ -526,16 +526,5 @@
     "latest_chapter_url": "https://arenascan.com/the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch-chapter-3/",
     "total_chapters": 3,
     "first_seen": "2026-11-07T04:53:03Z"
-  },
-  {
-    "id": "the-cursed-villainess-bought-as-a-toy-i-became-the-perfect-prince-s-one-and-only-obsession",
-    "title": "The Cursed Villainess: Bought as a Toy, I Became the Perfect Prince’s One and Only Obsession!?",
-    "series_url": "https://arenascan.com/manga/the-cursed-villainess-bought-as-a-toy-i-became-the-perfect-prince-s-one-and-only-obsession/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-08-15-05-09-26-1786813766838.jpg",
-    "latest_chapter": 3.1,
-    "latest_chapter_title": "Chapter 3.1",
-    "latest_chapter_url": "https://arenascan.com/the-cursed-villainess-bought-as-a-toy-i-became-the-perfect-prince-s-one-and-only-obsession-chapter-3-1/",
-    "total_chapters": 4,
-    "first_seen": "2026-11-06T18:52:09Z"
   }
 ]
