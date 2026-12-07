@@ -121,6 +121,17 @@
     "first_seen": "2026-11-29T01:01:48Z"
   },
   {
+    "id": "invincible-mumu",
+    "title": "Invincible Mumu",
+    "series_url": "https://arenascan.com/manga/invincible-mumu/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/419a3eafd8e34339fc10d4d87be24412f23d7889@280.webp",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/invincible-mumu-chapter-9/",
+    "total_chapters": 9,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
     "id": "sunbae-you-re-the-weird-one-here-right",
     "title": "Sunbae, You’re the weird one here, Right?",
     "series_url": "https://arenascan.com/manga/sunbae-you-re-the-weird-one-here-right/",
@@ -209,17 +220,6 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "invincible-mumu",
-    "title": "Invincible Mumu",
-    "series_url": "https://arenascan.com/manga/invincible-mumu/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/419a3eafd8e34339fc10d4d87be24412f23d7889@280.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/invincible-mumu-chapter-8/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
     "id": "terror-at-three-kingdoms-peace-high",
     "title": "Terror at Three Kingdoms Peace High",
     "series_url": "https://arenascan.com/manga/terror-at-three-kingdoms-peace-high/",
@@ -301,10 +301,10 @@
     "title": "Your Garden",
     "series_url": "https://arenascan.com/manga/your-garden/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/i541252.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/your-garden-chapter-8/",
-    "total_chapters": 8,
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/your-garden-chapter-9/",
+    "total_chapters": 9,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -515,16 +515,5 @@
     "latest_chapter_url": "https://arenascan.com/the-executed-villainess-rewinds-time-to-take-her-revenge-chapter-8/",
     "total_chapters": 8,
     "first_seen": "2026-11-09T04:36:13Z"
-  },
-  {
-    "id": "the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch",
-    "title": "The Strongest Dungeon Streamer! Suddenly transported back to the world of 10 years ago, I’m starting over from scratch!",
-    "series_url": "https://arenascan.com/manga/the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-09-28-11-54-59-1790639699046.jpg",
-    "latest_chapter": 3.0,
-    "latest_chapter_title": "Chapter 3",
-    "latest_chapter_url": "https://arenascan.com/the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch-chapter-3/",
-    "total_chapters": 3,
-    "first_seen": "2026-11-07T04:53:03Z"
   }
 ]
