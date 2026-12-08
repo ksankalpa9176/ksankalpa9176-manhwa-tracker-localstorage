@@ -220,17 +220,6 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "operation-seduction",
-    "title": "Operation Seduction",
-    "series_url": "https://arenascan.com/manga/operation-seduction/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/03c58b1f82e8.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/operation-seduction-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
     "id": "terror-at-three-kingdoms-peace-high",
     "title": "Terror at Three Kingdoms Peace High",
     "series_url": "https://arenascan.com/manga/terror-at-three-kingdoms-peace-high/",
@@ -297,6 +286,28 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
+    "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
+    "title": "Online Game: Divine Knight, Is Destroying Stars with Your Bare Hands Really That Hard?",
+    "series_url": "https://arenascan.com/manga/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/48aa9e9660373396a401cdc15190960fab90cf7c@280.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
+    "id": "the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes",
+    "title": "The Legendary Eye Master! I Create the Heavens and Earth with My Own Eyes",
+    "series_url": "https://arenascan.com/manga/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0b7bf066c296.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-8/",
+    "total_chapters": 9,
+    "first_seen": "2026-11-27T23:54:21Z"
+  },
+  {
     "id": "your-garden",
     "title": "Your Garden",
     "series_url": "https://arenascan.com/manga/your-garden/",
@@ -330,17 +341,6 @@
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
-    "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
-    "title": "Online Game: Divine Knight, Is Destroying Stars with Your Bare Hands Really That Hard?",
-    "series_url": "https://arenascan.com/manga/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/48aa9e9660373396a401cdc15190960fab90cf7c@280.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard-chapter-5/",
-    "total_chapters": 5,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
     "id": "all-my-summons-have-sss-level-talents",
     "title": "All my summons have SSS-level talents",
     "series_url": "https://arenascan.com/manga/all-my-summons-have-sss-level-talents/",
@@ -349,17 +349,6 @@
     "latest_chapter_title": "Chapter 4",
     "latest_chapter_url": "https://arenascan.com/all-my-summons-have-sss-level-talents-chapter-4/",
     "total_chapters": 4,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes",
-    "title": "The Legendary Eye Master! I Create the Heavens and Earth with My Own Eyes",
-    "series_url": "https://arenascan.com/manga/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0b7bf066c296.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-7/",
-    "total_chapters": 8,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -400,10 +389,10 @@
     "title": "Don’t Pretend It’s the First Time",
     "series_url": "https://arenascan.com/manga/don-t-pretend-it-s-the-first-time/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/691dbce9128f.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-4/",
-    "total_chapters": 5,
+    "latest_chapter": 5.0,
+    "latest_chapter_title": "Chapter 5",
+    "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-5/",
+    "total_chapters": 6,
     "first_seen": "2026-11-24T04:35:05Z"
   },
   {
