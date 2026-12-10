@@ -33,6 +33,17 @@
     "first_seen": "2026-12-04T20:17:25Z"
   },
   {
+    "id": "lumberjack",
+    "title": "Lumberjack",
+    "series_url": "https://arenascan.com/manga/lumberjack/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e177e9a5adb7.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/lumberjack-chapter-8/",
+    "total_chapters": 9,
+    "first_seen": "2026-12-04T10:05:54Z"
+  },
+  {
     "id": "nine-star-hegemon-body-technique",
     "title": "Nine-Star Hegemon Body Technique",
     "series_url": "https://arenascan.com/manga/nine-star-hegemon-body-technique/",
@@ -52,17 +63,6 @@
     "latest_chapter_title": "Chapter 5",
     "latest_chapter_url": "https://arenascan.com/60-frames-ahead-chapter-5/",
     "total_chapters": 5,
-    "first_seen": "2026-12-04T10:05:54Z"
-  },
-  {
-    "id": "lumberjack",
-    "title": "Lumberjack",
-    "series_url": "https://arenascan.com/manga/lumberjack/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e177e9a5adb7.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/lumberjack-chapter-7/",
-    "total_chapters": 8,
     "first_seen": "2026-12-04T10:05:54Z"
   },
   {
@@ -130,6 +130,17 @@
     "latest_chapter_url": "https://arenascan.com/onimusha-way-of-the-sword-chapter-8/",
     "total_chapters": 8,
     "first_seen": "2026-11-29T01:01:48Z"
+  },
+  {
+    "id": "i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death",
+    "title": "I Was Chosen by a Woman on the Verge of Freezing to Death",
+    "series_url": "https://arenascan.com/manga/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/bac0bdb9668a.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death-chapter-8/",
+    "total_chapters": 9,
+    "first_seen": "2026-11-28T16:37:18Z"
   },
   {
     "id": "yamagami-sama-to-okiniiri",
@@ -227,17 +238,6 @@
     "latest_chapter": 6.0,
     "latest_chapter_title": "Chapter 6",
     "latest_chapter_url": "https://arenascan.com/my-childhood-friend-called-me-a-man-of-convenience-behind-my-back-i-want-to-reset-my-favor-and-live-a-normal-youth-chapter-6/",
-    "total_chapters": 6,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death",
-    "title": "I Was Chosen by a Woman on the Verge of Freezing to Death",
-    "series_url": "https://arenascan.com/manga/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/bac0bdb9668a.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death-chapter-5/",
     "total_chapters": 6,
     "first_seen": "2026-11-28T16:37:18Z"
   },
