@@ -301,10 +301,10 @@
     "title": "All my summons have SSS-level talents",
     "series_url": "https://arenascan.com/manga/all-my-summons-have-sss-level-talents/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a592a14cb1d0.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/all-my-summons-have-sss-level-talents-chapter-5/",
-    "total_chapters": 5,
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/all-my-summons-have-sss-level-talents-chapter-7/",
+    "total_chapters": 7,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -385,6 +385,17 @@
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
+    "id": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
+    "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+    "series_url": "https://arenascan.com/manga/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f2724d0317e8.webp",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother-chapter-9/",
+    "total_chapters": 9,
+    "first_seen": "2026-11-24T04:35:05Z"
+  },
+  {
     "id": "don-t-pretend-it-s-the-first-time",
     "title": "Don’t Pretend It’s the First Time",
     "series_url": "https://arenascan.com/manga/don-t-pretend-it-s-the-first-time/",
@@ -393,17 +404,6 @@
     "latest_chapter_title": "Chapter 5",
     "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-5/",
     "total_chapters": 6,
-    "first_seen": "2026-11-24T04:35:05Z"
-  },
-  {
-    "id": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
-    "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
-    "series_url": "https://arenascan.com/manga/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f2724d0317e8.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother-chapter-7/",
-    "total_chapters": 7,
     "first_seen": "2026-11-24T04:35:05Z"
   },
   {
@@ -449,16 +449,5 @@
     "latest_chapter_url": "https://arenascan.com/looking-for-assistant-manager-kim-chapter-2/",
     "total_chapters": 2,
     "first_seen": "2026-11-12T05:42:06Z"
-  },
-  {
-    "id": "magical-girl-78-years-old-ma-bok-hee",
-    "title": "Magical Girl 78 Years Old Ma Bok-Hee",
-    "series_url": "https://arenascan.com/manga/magical-girl-78-years-old-ma-bok-hee/",
-    "cover_url": "https://arenascan.com/wp-content/uploads/2025/12/e7fdd853-bc23-436b-b35c-b29fb42f24e5.jpg",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/magical-girl-78-years-old-ma-bok-hee-chapter-6/",
-    "total_chapters": 6,
-    "first_seen": "2026-11-11T04:38:58Z"
   }
 ]
