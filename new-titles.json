@@ -11,17 +11,6 @@
     "first_seen": "2026-12-12T05:04:16Z"
   },
   {
-    "id": "the-executed-villainess-rewinds-time-to-take-her-revenge",
-    "title": "The Executed Villainess Rewinds Time to Take Her Revenge",
-    "series_url": "https://arenascan.com/manga/the-executed-villainess-rewinds-time-to-take-her-revenge/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-08-06-04-39-55-1786034395113.png",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/the-executed-villainess-rewinds-time-to-take-her-revenge-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-12-10T19:13:03Z"
-  },
-  {
     "id": "my-skill-bar-is-full-of-monsters",
     "title": "My Skill Bar Is Full of Monsters",
     "series_url": "https://arenascan.com/manga/my-skill-bar-is-full-of-monsters/",
@@ -30,6 +19,17 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/my-skill-bar-is-full-of-monsters-chapter-7/",
     "total_chapters": 7,
+    "first_seen": "2026-12-10T19:13:03Z"
+  },
+  {
+    "id": "the-executed-villainess-rewinds-time-to-take-her-revenge",
+    "title": "The Executed Villainess Rewinds Time to Take Her Revenge",
+    "series_url": "https://arenascan.com/manga/the-executed-villainess-rewinds-time-to-take-her-revenge/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-08-06-04-39-55-1786034395113.png",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/the-executed-villainess-rewinds-time-to-take-her-revenge-chapter-9/",
+    "total_chapters": 9,
     "first_seen": "2026-12-10T19:13:03Z"
   },
   {
@@ -449,16 +449,5 @@
     "latest_chapter_url": "https://arenascan.com/the-plain-lady-becomes-a-capable-empress-chapter-3-2/",
     "total_chapters": 9,
     "first_seen": "2026-11-13T00:53:01Z"
-  },
-  {
-    "id": "looking-for-assistant-manager-kim",
-    "title": "Looking For Assistant Manager Kim",
-    "series_url": "https://arenascan.com/manga/looking-for-assistant-manager-kim/",
-    "cover_url": "https://arenascan.com/wp-content/uploads/2025/07/4ce78d5c-203e-4afa-88c0-2cc42aeba5ca.jpg",
-    "latest_chapter": 2.0,
-    "latest_chapter_title": "Chapter 2",
-    "latest_chapter_url": "https://arenascan.com/looking-for-assistant-manager-kim-chapter-2/",
-    "total_chapters": 2,
-    "first_seen": "2026-11-12T05:42:06Z"
   }
 ]
