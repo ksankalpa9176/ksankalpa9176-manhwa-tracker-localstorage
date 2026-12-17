@@ -1,5 +1,27 @@
 [
   {
+    "id": "that-year-that-girl",
+    "title": "That Year, That Girl",
+    "series_url": "https://arenascan.com/manga/that-year-that-girl/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f41629736336.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/that-year-that-girl-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-12-17T20:16:51Z"
+  },
+  {
+    "id": "another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts",
+    "title": "Another world invasion, I’m busy collecting monsters and signing contracts",
+    "series_url": "https://arenascan.com/manga/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a58c8d33142d.webp",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/another-world-invasion-i-m-busy-collecting-monsters-and-signing-contracts-chapter-9/",
+    "total_chapters": 9,
+    "first_seen": "2026-12-17T20:16:51Z"
+  },
+  {
     "id": "lookism-big-deal",
     "title": "Lookism: Big Deal",
     "series_url": "https://arenascan.com/manga/lookism-big-deal/",
@@ -70,10 +92,10 @@
     "title": "I Married My Husband’s Younger Brother",
     "series_url": "https://arenascan.com/manga/i-married-my-husband-s-younger-brother/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/8a180aebdd33.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/i-married-my-husband-s-younger-brother-chapter-6/",
-    "total_chapters": 7,
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/i-married-my-husband-s-younger-brother-chapter-7/",
+    "total_chapters": 8,
     "first_seen": "2026-12-07T21:23:08Z"
   },
   {
@@ -81,10 +103,10 @@
     "title": "My Artifact Stats Stack Infinitely",
     "series_url": "https://arenascan.com/manga/my-artifact-stats-stack-infinitely/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/d558fe07317f.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/my-artifact-stats-stack-infinitely-chapter-5/",
-    "total_chapters": 5,
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/my-artifact-stats-stack-infinitely-chapter-6/",
+    "total_chapters": 6,
     "first_seen": "2026-12-05T05:57:07Z"
   },
   {
@@ -92,11 +114,22 @@
     "title": "In Her Eyes",
     "series_url": "https://arenascan.com/manga/in-her-eyes/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e3c23f9bf50d.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/in-her-eyes-chapter-4/",
-    "total_chapters": 5,
+    "latest_chapter": 5.0,
+    "latest_chapter_title": "Chapter 5",
+    "latest_chapter_url": "https://arenascan.com/in-her-eyes-chapter-5/",
+    "total_chapters": 6,
     "first_seen": "2026-12-04T20:17:25Z"
+  },
+  {
+    "id": "60-frames-ahead",
+    "title": "60 Frames Ahead",
+    "series_url": "https://arenascan.com/manga/60-frames-ahead/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a08dbde279e3.webp",
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/60-frames-ahead-chapter-6/",
+    "total_chapters": 6,
+    "first_seen": "2026-12-04T10:05:54Z"
   },
   {
     "id": "nine-star-hegemon-body-technique",
@@ -110,26 +143,15 @@
     "first_seen": "2026-12-04T10:05:54Z"
   },
   {
-    "id": "lumberjack",
-    "title": "Lumberjack",
-    "series_url": "https://arenascan.com/manga/lumberjack/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e177e9a5adb7.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/lumberjack-chapter-8/",
-    "total_chapters": 9,
-    "first_seen": "2026-12-04T10:05:54Z"
-  },
-  {
-    "id": "60-frames-ahead",
-    "title": "60 Frames Ahead",
-    "series_url": "https://arenascan.com/manga/60-frames-ahead/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a08dbde279e3.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/60-frames-ahead-chapter-5/",
-    "total_chapters": 5,
-    "first_seen": "2026-12-04T10:05:54Z"
+    "id": "the-club-released-me-not-knowing-i-had-regressed",
+    "title": "The Club Released Me, Not Knowing I Had Regressed",
+    "series_url": "https://arenascan.com/manga/the-club-released-me-not-knowing-i-had-regressed/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-01-05-43-43-1796147023479.png",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/the-club-released-me-not-knowing-i-had-regressed-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-12-03T17:48:22Z"
   },
   {
     "id": "surviving-the-northern-front-with-gukbap",
@@ -140,28 +162,6 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/surviving-the-northern-front-with-gukbap-chapter-7/",
     "total_chapters": 7,
-    "first_seen": "2026-12-03T17:48:22Z"
-  },
-  {
-    "id": "ero-ero-ajeossi-series",
-    "title": "Ero Ero, Ajeossi♡ Series",
-    "series_url": "https://arenascan.com/manga/ero-ero-ajeossi-series/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/7afeb4b0acf1.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/ero-ero-ajeossi-series-chapter-7/",
-    "total_chapters": 7,
-    "first_seen": "2026-12-03T17:48:22Z"
-  },
-  {
-    "id": "the-club-released-me-not-knowing-i-had-regressed",
-    "title": "The Club Released Me, Not Knowing I Had Regressed",
-    "series_url": "https://arenascan.com/manga/the-club-released-me-not-knowing-i-had-regressed/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-01-05-43-43-1796147023479.png",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/the-club-released-me-not-knowing-i-had-regressed-chapter-6/",
-    "total_chapters": 6,
     "first_seen": "2026-12-03T17:48:22Z"
   },
   {
@@ -198,14 +198,25 @@
     "first_seen": "2026-11-29T01:01:48Z"
   },
   {
-    "id": "i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death",
-    "title": "I Was Chosen by a Woman on the Verge of Freezing to Death",
-    "series_url": "https://arenascan.com/manga/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/bac0bdb9668a.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/i-was-chosen-by-a-woman-on-the-verge-of-freezing-to-death-chapter-8/",
-    "total_chapters": 9,
+    "id": "put-up-with-me-for-a-long-time",
+    "title": "Put Up With Me for a Long Time",
+    "series_url": "https://arenascan.com/manga/put-up-with-me-for-a-long-time/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0d32c6f97f06.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/put-up-with-me-for-a-long-time-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
+    "id": "sunbae-you-re-the-weird-one-here-right",
+    "title": "Sunbae, You’re the weird one here, Right?",
+    "series_url": "https://arenascan.com/manga/sunbae-you-re-the-weird-one-here-right/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/aad9147ddca5.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/sunbae-you-re-the-weird-one-here-right-chapter-7/",
+    "total_chapters": 8,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -217,50 +228,6 @@
     "latest_chapter_title": "Chapter 5",
     "latest_chapter_url": "https://arenascan.com/yamagami-sama-to-okiniiri-chapter-5/",
     "total_chapters": 5,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "brother-qualification",
-    "title": "Brother Qualification",
-    "series_url": "https://arenascan.com/manga/brother-qualification/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/496b11f796e1.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/brother-qualification-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "my-snake-like-bias-is-obsessed-with-me",
-    "title": "My Snake-Like Bias Is Obsessed with Me",
-    "series_url": "https://arenascan.com/manga/my-snake-like-bias-is-obsessed-with-me/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/118177837d4f.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/my-snake-like-bias-is-obsessed-with-me-chapter-8/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "sunbae-you-re-the-weird-one-here-right",
-    "title": "Sunbae, You’re the weird one here, Right?",
-    "series_url": "https://arenascan.com/manga/sunbae-you-re-the-weird-one-here-right/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/aad9147ddca5.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/sunbae-you-re-the-weird-one-here-right-chapter-6/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "put-up-with-me-for-a-long-time",
-    "title": "Put Up With Me for a Long Time",
-    "series_url": "https://arenascan.com/manga/put-up-with-me-for-a-long-time/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0d32c6f97f06.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/put-up-with-me-for-a-long-time-chapter-6/",
-    "total_chapters": 7,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
@@ -308,17 +275,6 @@
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
-    "id": "evil-deeds",
-    "title": "Evil Deeds",
-    "series_url": "https://arenascan.com/manga/evil-deeds/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/8dd2f35b91bc.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/evil-deeds-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
     "id": "do-or-die",
     "title": "Do or Die!",
     "series_url": "https://arenascan.com/manga/do-or-die/",
@@ -328,6 +284,17 @@
     "latest_chapter_url": "https://arenascan.com/do-or-die-chapter-6/",
     "total_chapters": 7,
     "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
+    "id": "the-invincible-returnee",
+    "title": "The Invincible Returnee",
+    "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/25b31b9fbdd3.webp",
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/the-invincible-returnee-chapter-6/",
+    "total_chapters": 6,
+    "first_seen": "2026-11-27T23:54:21Z"
   },
   {
     "id": "online-game-divine-knight-is-destroying-stars-with-your-bare-hands-really-that-hard",
@@ -349,28 +316,6 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/all-my-summons-have-sss-level-talents-chapter-7/",
     "total_chapters": 7,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes",
-    "title": "The Legendary Eye Master! I Create the Heavens and Earth with My Own Eyes",
-    "series_url": "https://arenascan.com/manga/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0b7bf066c296.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/the-legendary-eye-master-i-create-the-heavens-and-earth-with-my-own-eyes-chapter-8/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "the-invincible-returnee",
-    "title": "The Invincible Returnee",
-    "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/25b31b9fbdd3.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/the-invincible-returnee-chapter-5/",
-    "total_chapters": 5,
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
@@ -396,15 +341,15 @@
     "first_seen": "2026-11-27T23:54:21Z"
   },
   {
-    "id": "dimension-system",
-    "title": "Dimension system",
-    "series_url": "https://arenascan.com/manga/dimension-system/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f477e8632bee.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/dimension-system-chapter-6/",
-    "total_chapters": 6,
-    "first_seen": "2026-11-27T23:54:21Z"
+    "id": "don-t-pretend-it-s-the-first-time",
+    "title": "Don’t Pretend It’s the First Time",
+    "series_url": "https://arenascan.com/manga/don-t-pretend-it-s-the-first-time/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/691dbce9128f.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-11-24T04:35:05Z"
   },
   {
     "id": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
@@ -415,17 +360,6 @@
     "latest_chapter_title": "Chapter 9",
     "latest_chapter_url": "https://arenascan.com/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother-chapter-9/",
     "total_chapters": 9,
-    "first_seen": "2026-11-24T04:35:05Z"
-  },
-  {
-    "id": "don-t-pretend-it-s-the-first-time",
-    "title": "Don’t Pretend It’s the First Time",
-    "series_url": "https://arenascan.com/manga/don-t-pretend-it-s-the-first-time/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/691dbce9128f.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-5/",
-    "total_chapters": 6,
     "first_seen": "2026-11-24T04:35:05Z"
   }
 ]
