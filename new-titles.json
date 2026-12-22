@@ -81,10 +81,10 @@
     "title": "That Year, That Girl",
     "series_url": "https://arenascan.com/manga/that-year-that-girl/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f41629736336.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/that-year-that-girl-chapter-7/",
-    "total_chapters": 8,
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/that-year-that-girl-chapter-8/",
+    "total_chapters": 9,
     "first_seen": "2026-12-17T20:16:51Z"
   },
   {
@@ -264,6 +264,17 @@
     "first_seen": "2026-11-29T01:01:48Z"
   },
   {
+    "id": "put-up-with-me-for-a-long-time",
+    "title": "Put Up With Me for a Long Time",
+    "series_url": "https://arenascan.com/manga/put-up-with-me-for-a-long-time/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0d32c6f97f06.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/put-up-with-me-for-a-long-time-chapter-8/",
+    "total_chapters": 9,
+    "first_seen": "2026-11-28T16:37:18Z"
+  },
+  {
     "id": "sunbae-you-re-the-weird-one-here-right",
     "title": "Sunbae, You’re the weird one here, Right?",
     "series_url": "https://arenascan.com/manga/sunbae-you-re-the-weird-one-here-right/",
@@ -272,17 +283,6 @@
     "latest_chapter_title": "Chapter 8",
     "latest_chapter_url": "https://arenascan.com/sunbae-you-re-the-weird-one-here-right-chapter-8/",
     "total_chapters": 9,
-    "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "put-up-with-me-for-a-long-time",
-    "title": "Put Up With Me for a Long Time",
-    "series_url": "https://arenascan.com/manga/put-up-with-me-for-a-long-time/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/0d32c6f97f06.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/put-up-with-me-for-a-long-time-chapter-7/",
-    "total_chapters": 8,
     "first_seen": "2026-11-28T16:37:18Z"
   },
   {
