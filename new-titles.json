@@ -1,5 +1,16 @@
 [
   {
+    "id": "looking-for-assistant-manager-kim",
+    "title": "Looking For Assistant Manager Kim",
+    "series_url": "https://arenascan.com/manga/looking-for-assistant-manager-kim/",
+    "cover_url": "https://arenascan.com/wp-content/uploads/2025/07/4ce78d5c-203e-4afa-88c0-2cc42aeba5ca.jpg",
+    "latest_chapter": 2.0,
+    "latest_chapter_title": "Chapter 2",
+    "latest_chapter_url": "https://arenascan.com/looking-for-assistant-manager-kim-chapter-2/",
+    "total_chapters": 2,
+    "first_seen": "2026-12-23T21:03:12Z"
+  },
+  {
     "id": "surviving-as-the-assassinated-crown-prince",
     "title": "Surviving as the Assassinated Crown Prince",
     "series_url": "https://arenascan.com/manga/surviving-as-the-assassinated-crown-prince/",
@@ -11,15 +22,15 @@
     "first_seen": "2026-12-23T21:03:12Z"
   },
   {
-    "id": "looking-for-assistant-manager-kim",
-    "title": "Looking For Assistant Manager Kim",
-    "series_url": "https://arenascan.com/manga/looking-for-assistant-manager-kim/",
-    "cover_url": "https://arenascan.com/wp-content/uploads/2025/07/4ce78d5c-203e-4afa-88c0-2cc42aeba5ca.jpg",
-    "latest_chapter": 2.0,
-    "latest_chapter_title": "Chapter 2",
-    "latest_chapter_url": "https://arenascan.com/looking-for-assistant-manager-kim-chapter-2/",
-    "total_chapters": 2,
-    "first_seen": "2026-12-23T21:03:12Z"
+    "id": "my-modern-dungeon-life-begins-with-gacha",
+    "title": "My Modern Dungeon Life Begins with Gacha",
+    "series_url": "https://arenascan.com/manga/my-modern-dungeon-life-begins-with-gacha/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-16-06-21-21-1797445281029.webp",
+    "latest_chapter": 5.0,
+    "latest_chapter_title": "Chapter 5",
+    "latest_chapter_url": "https://arenascan.com/my-modern-dungeon-life-begins-with-gacha-chapter-5/",
+    "total_chapters": 6,
+    "first_seen": "2026-12-19T22:45:19Z"
   },
   {
     "id": "i-m-the-king-of-trade-in-this-life",
@@ -41,17 +52,6 @@
     "latest_chapter_title": "Chapter 7",
     "latest_chapter_url": "https://arenascan.com/my-basic-attacks-can-steal-everything-chapter-7/",
     "total_chapters": 7,
-    "first_seen": "2026-12-19T22:45:19Z"
-  },
-  {
-    "id": "my-modern-dungeon-life-begins-with-gacha",
-    "title": "My Modern Dungeon Life Begins with Gacha",
-    "series_url": "https://arenascan.com/manga/my-modern-dungeon-life-begins-with-gacha/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-16-06-21-21-1797445281029.webp",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/my-modern-dungeon-life-begins-with-gacha-chapter-4/",
-    "total_chapters": 5,
     "first_seen": "2026-12-19T22:45:19Z"
   },
   {
@@ -416,27 +416,5 @@
     "latest_chapter_url": "https://arenascan.com/the-purgatory-artist-chapter-1/",
     "total_chapters": 1,
     "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "don-t-pretend-it-s-the-first-time",
-    "title": "Don’t Pretend It’s the First Time",
-    "series_url": "https://arenascan.com/manga/don-t-pretend-it-s-the-first-time/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/691dbce9128f.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/don-t-pretend-it-s-the-first-time-chapter-7/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-24T04:35:05Z"
-  },
-  {
-    "id": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
-    "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
-    "series_url": "https://arenascan.com/manga/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f2724d0317e8.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/the-discarded-former-knight-commander-is-taken-in-by-a-single-mother-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-11-24T04:35:05Z"
   }
 ]
