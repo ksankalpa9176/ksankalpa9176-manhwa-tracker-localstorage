@@ -1,5 +1,38 @@
 [
   {
+    "id": "i-received-something-i-never-should-have",
+    "title": "I Received Something I Never Should Have",
+    "series_url": "https://arenascan.com/manga/i-received-something-i-never-should-have/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/d69a0b76535a.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/i-received-something-i-never-should-have-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-12-26T04:33:06Z"
+  },
+  {
+    "id": "youngest-on-the-top",
+    "title": "Youngest On The Top",
+    "series_url": "https://arenascan.com/manga/youngest-on-the-top/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/6faabfa6bd55.webp",
+    "latest_chapter": 1.0,
+    "latest_chapter_title": "Chapter 1",
+    "latest_chapter_url": "https://arenascan.com/youngest-on-the-top-chapter-1/",
+    "total_chapters": 2,
+    "first_seen": "2026-12-26T04:33:06Z"
+  },
+  {
+    "id": "the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch",
+    "title": "The Strongest Dungeon Streamer! Suddenly transported back to the world of 10 years ago, I’m starting over from scratch!",
+    "series_url": "https://arenascan.com/manga/the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-09-28-11-54-59-1790639699046.jpg",
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/the-strongest-dungeon-streamer-suddenly-transported-back-to-the-world-of-10-years-ago-i-m-starting-over-from-scratch-chapter-4/",
+    "total_chapters": 4,
+    "first_seen": "2026-12-26T04:33:06Z"
+  },
+  {
     "id": "ms-lilina-the-guild-receptionist-is-cold-only-to-me",
     "title": "Ms. Lilina, the guild receptionist, is cold only to me",
     "series_url": "https://arenascan.com/manga/ms-lilina-the-guild-receptionist-is-cold-only-to-me/",
@@ -202,10 +235,10 @@
     "title": "My Artifact Stats Stack Infinitely",
     "series_url": "https://arenascan.com/manga/my-artifact-stats-stack-infinitely/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/d558fe07317f.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/my-artifact-stats-stack-infinitely-chapter-7/",
-    "total_chapters": 7,
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/my-artifact-stats-stack-infinitely-chapter-8/",
+    "total_chapters": 8,
     "first_seen": "2026-12-05T05:57:07Z"
   },
   {
