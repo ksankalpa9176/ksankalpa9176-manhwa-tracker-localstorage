@@ -77,6 +77,17 @@
     "first_seen": "2026-12-23T21:03:12Z"
   },
   {
+    "id": "my-basic-attacks-can-steal-everything",
+    "title": "My Basic Attacks Can Steal Everything",
+    "series_url": "https://arenascan.com/manga/my-basic-attacks-can-steal-everything/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2590e0b0e42b.webp",
+    "latest_chapter": 8.0,
+    "latest_chapter_title": "Chapter 8",
+    "latest_chapter_url": "https://arenascan.com/my-basic-attacks-can-steal-everything-chapter-8/",
+    "total_chapters": 8,
+    "first_seen": "2026-12-19T22:45:19Z"
+  },
+  {
     "id": "i-m-the-king-of-trade-in-this-life",
     "title": "I’m the King of Trade in This Life",
     "series_url": "https://arenascan.com/manga/i-m-the-king-of-trade-in-this-life/",
@@ -107,17 +118,6 @@
     "latest_chapter_title": "Chapter 5",
     "latest_chapter_url": "https://arenascan.com/my-modern-dungeon-life-begins-with-gacha-chapter-5/",
     "total_chapters": 6,
-    "first_seen": "2026-12-19T22:45:19Z"
-  },
-  {
-    "id": "my-basic-attacks-can-steal-everything",
-    "title": "My Basic Attacks Can Steal Everything",
-    "series_url": "https://arenascan.com/manga/my-basic-attacks-can-steal-everything/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2590e0b0e42b.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/my-basic-attacks-can-steal-everything-chapter-7/",
-    "total_chapters": 7,
     "first_seen": "2026-12-19T22:45:19Z"
   },
   {
@@ -253,6 +253,17 @@
     "first_seen": "2026-12-04T20:17:25Z"
   },
   {
+    "id": "60-frames-ahead",
+    "title": "60 Frames Ahead",
+    "series_url": "https://arenascan.com/manga/60-frames-ahead/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a08dbde279e3.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/60-frames-ahead-chapter-7/",
+    "total_chapters": 7,
+    "first_seen": "2026-12-04T10:05:54Z"
+  },
+  {
     "id": "nine-star-hegemon-body-technique",
     "title": "Nine-Star Hegemon Body Technique",
     "series_url": "https://arenascan.com/manga/nine-star-hegemon-body-technique/",
@@ -261,17 +272,6 @@
     "latest_chapter_title": "Chapter 8",
     "latest_chapter_url": "https://arenascan.com/nine-star-hegemon-body-technique-chapter-8/",
     "total_chapters": 9,
-    "first_seen": "2026-12-04T10:05:54Z"
-  },
-  {
-    "id": "60-frames-ahead",
-    "title": "60 Frames Ahead",
-    "series_url": "https://arenascan.com/manga/60-frames-ahead/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a08dbde279e3.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/60-frames-ahead-chapter-6/",
-    "total_chapters": 6,
     "first_seen": "2026-12-04T10:05:54Z"
   },
   {
@@ -405,49 +405,5 @@
     "latest_chapter_url": "https://arenascan.com/do-or-die-chapter-6/",
     "total_chapters": 7,
     "first_seen": "2026-11-28T16:37:18Z"
-  },
-  {
-    "id": "the-invincible-returnee",
-    "title": "The Invincible Returnee",
-    "series_url": "https://arenascan.com/manga/the-invincible-returnee/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/25b31b9fbdd3.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/the-invincible-returnee-chapter-7/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "all-my-summons-have-sss-level-talents",
-    "title": "All my summons have SSS-level talents",
-    "series_url": "https://arenascan.com/manga/all-my-summons-have-sss-level-talents/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/a592a14cb1d0.webp",
-    "latest_chapter": 7.0,
-    "latest_chapter_title": "Chapter 7",
-    "latest_chapter_url": "https://arenascan.com/all-my-summons-have-sss-level-talents-chapter-7/",
-    "total_chapters": 7,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "hold-on",
-    "title": "Hold On",
-    "series_url": "https://arenascan.com/manga/hold-on/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/7213da43e88a.webp",
-    "latest_chapter": 1.0,
-    "latest_chapter_title": "Chapter 1",
-    "latest_chapter_url": "https://arenascan.com/hold-on-chapter-1/",
-    "total_chapters": 2,
-    "first_seen": "2026-11-27T23:54:21Z"
-  },
-  {
-    "id": "the-purgatory-artist",
-    "title": "The Purgatory Artist",
-    "series_url": "https://arenascan.com/manga/the-purgatory-artist/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/725929baa3eba0e6672266ab3dff994ae46ae85b@280.webp",
-    "latest_chapter": 1.0,
-    "latest_chapter_title": "Chapter 1",
-    "latest_chapter_url": "https://arenascan.com/the-purgatory-artist-chapter-1/",
-    "total_chapters": 1,
-    "first_seen": "2026-11-27T23:54:21Z"
   }
 ]
