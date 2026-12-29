@@ -143,17 +143,6 @@
     "first_seen": "2026-12-19T22:45:19Z"
   },
   {
-    "id": "that-year-that-girl",
-    "title": "That Year, That Girl",
-    "series_url": "https://arenascan.com/manga/that-year-that-girl/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/f41629736336.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/that-year-that-girl-chapter-8/",
-    "total_chapters": 9,
-    "first_seen": "2026-12-17T20:16:51Z"
-  },
-  {
     "id": "the-lawyer-who-sees-through-faces",
     "title": "The Lawyer Who Sees Through Faces",
     "series_url": "https://arenascan.com/manga/the-lawyer-who-sees-through-faces/",
@@ -306,16 +295,5 @@
     "latest_chapter_url": "https://arenascan.com/hoyeonjigi-chapter-2/",
     "total_chapters": 3,
     "first_seen": "2026-11-30T20:48:11Z"
-  },
-  {
-    "id": "onimusha-way-of-the-sword",
-    "title": "Onimusha: Way of the Sword",
-    "series_url": "https://arenascan.com/manga/onimusha-way-of-the-sword/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/676069a2b544.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/onimusha-way-of-the-sword-chapter-8/",
-    "total_chapters": 8,
-    "first_seen": "2026-11-29T01:01:48Z"
   }
 ]
