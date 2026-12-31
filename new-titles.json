@@ -88,6 +88,17 @@
     "first_seen": "2026-12-23T21:03:12Z"
   },
   {
+    "id": "my-modern-dungeon-life-begins-with-gacha",
+    "title": "My Modern Dungeon Life Begins with Gacha",
+    "series_url": "https://arenascan.com/manga/my-modern-dungeon-life-begins-with-gacha/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-16-06-21-21-1797445281029.webp",
+    "latest_chapter": 6.0,
+    "latest_chapter_title": "Chapter 6",
+    "latest_chapter_url": "https://arenascan.com/my-modern-dungeon-life-begins-with-gacha-chapter-6/",
+    "total_chapters": 7,
+    "first_seen": "2026-12-19T22:45:19Z"
+  },
+  {
     "id": "my-basic-attacks-can-steal-everything",
     "title": "My Basic Attacks Can Steal Everything",
     "series_url": "https://arenascan.com/manga/my-basic-attacks-can-steal-everything/",
@@ -118,17 +129,6 @@
     "latest_chapter_title": "Chapter 8",
     "latest_chapter_url": "https://arenascan.com/the-three-genius-siblings-founded-the-wudang-sect-while-playing-around-chapter-8/",
     "total_chapters": 8,
-    "first_seen": "2026-12-19T22:45:19Z"
-  },
-  {
-    "id": "my-modern-dungeon-life-begins-with-gacha",
-    "title": "My Modern Dungeon Life Begins with Gacha",
-    "series_url": "https://arenascan.com/manga/my-modern-dungeon-life-begins-with-gacha/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-16-06-21-21-1797445281029.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/my-modern-dungeon-life-begins-with-gacha-chapter-5/",
-    "total_chapters": 6,
     "first_seen": "2026-12-19T22:45:19Z"
   },
   {
@@ -231,15 +231,15 @@
     "first_seen": "2026-12-04T10:05:54Z"
   },
   {
-    "id": "nine-star-hegemon-body-technique",
-    "title": "Nine-Star Hegemon Body Technique",
-    "series_url": "https://arenascan.com/manga/nine-star-hegemon-body-technique/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-10-16-01-02-51-1792155771334.webp",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/nine-star-hegemon-body-technique-chapter-8/",
+    "id": "surviving-the-northern-front-with-gukbap",
+    "title": "Surviving the Northern Front with Gukbap",
+    "series_url": "https://arenascan.com/manga/surviving-the-northern-front-with-gukbap/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-02-07-34-09-1796240049096.jpg",
+    "latest_chapter": 9.0,
+    "latest_chapter_title": "Chapter 9",
+    "latest_chapter_url": "https://arenascan.com/surviving-the-northern-front-with-gukbap-chapter-9/",
     "total_chapters": 9,
-    "first_seen": "2026-12-04T10:05:54Z"
+    "first_seen": "2026-12-03T17:48:22Z"
   },
   {
     "id": "the-club-released-me-not-knowing-i-had-regressed",
@@ -253,17 +253,6 @@
     "first_seen": "2026-12-03T17:48:22Z"
   },
   {
-    "id": "surviving-the-northern-front-with-gukbap",
-    "title": "Surviving the Northern Front with Gukbap",
-    "series_url": "https://arenascan.com/manga/surviving-the-northern-front-with-gukbap/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-02-07-34-09-1796240049096.jpg",
-    "latest_chapter": 8.0,
-    "latest_chapter_title": "Chapter 8",
-    "latest_chapter_url": "https://arenascan.com/surviving-the-northern-front-with-gukbap-chapter-8/",
-    "total_chapters": 8,
-    "first_seen": "2026-12-03T17:48:22Z"
-  },
-  {
     "id": "accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing",
     "title": "Accidentally Summoned to Another World, I’ll Live a Peaceful Slow Life with the Goddess’s Blessing",
     "series_url": "https://arenascan.com/manga/accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing/",
@@ -273,16 +262,5 @@
     "latest_chapter_url": "https://arenascan.com/accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing-chapter-4/",
     "total_chapters": 4,
     "first_seen": "2026-12-02T13:33:09Z"
-  },
-  {
-    "id": "hoyeonjigi",
-    "title": "Hoyeonjigi",
-    "series_url": "https://arenascan.com/manga/hoyeonjigi/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/d85cb215ce40.webp",
-    "latest_chapter": 2.0,
-    "latest_chapter_title": "Chapter 2",
-    "latest_chapter_url": "https://arenascan.com/hoyeonjigi-chapter-2/",
-    "total_chapters": 3,
-    "first_seen": "2026-11-30T20:48:11Z"
   }
 ]
