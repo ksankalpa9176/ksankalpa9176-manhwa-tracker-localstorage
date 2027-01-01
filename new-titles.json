@@ -1,24 +1,13 @@
 [
   {
-    "id": "you-have-been-defended",
-    "title": "You Have Been Defended",
-    "series_url": "https://arenascan.com/manga/you-have-been-defended/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-27-05-03-36-1798347816107.webp",
-    "latest_chapter": 5.0,
-    "latest_chapter_title": "Chapter 5",
-    "latest_chapter_url": "https://arenascan.com/you-have-been-defended-chapter-5/",
-    "total_chapters": 5,
-    "first_seen": "2026-12-31T19:29:58Z"
-  },
-  {
     "id": "online-game-god-level-mechanical-hunter",
     "title": "Online Game: God-Level Mechanical Hunter",
     "series_url": "https://arenascan.com/manga/online-game-god-level-mechanical-hunter/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-28-04-59-36-1798477176188.jpg",
-    "latest_chapter": 3.0,
-    "latest_chapter_title": "Chapter 3",
-    "latest_chapter_url": "https://arenascan.com/online-game-god-level-mechanical-hunter-chapter-3/",
-    "total_chapters": 3,
+    "latest_chapter": 4.0,
+    "latest_chapter_title": "Chapter 4",
+    "latest_chapter_url": "https://arenascan.com/online-game-god-level-mechanical-hunter-chapter-4/",
+    "total_chapters": 4,
     "first_seen": "2026-12-31T19:29:58Z"
   },
   {
@@ -30,17 +19,6 @@
     "latest_chapter_title": "Chapter 3",
     "latest_chapter_url": "https://arenascan.com/dark-summoners-are-weak-i-start-by-summoning-the-shadow-legion-chapter-3/",
     "total_chapters": 3,
-    "first_seen": "2026-12-31T19:29:58Z"
-  },
-  {
-    "id": "the-lowest-ranked-hero-has-returned",
-    "title": "The Lowest-Ranked Hero Has Returned",
-    "series_url": "https://arenascan.com/manga/the-lowest-ranked-hero-has-returned/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-31-01-42-02-1798724522936.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/the-lowest-ranked-hero-has-returned-chapter-9/",
-    "total_chapters": 9,
     "first_seen": "2026-12-31T19:29:58Z"
   },
   {
@@ -143,6 +121,17 @@
     "first_seen": "2026-12-23T21:03:12Z"
   },
   {
+    "id": "i-m-the-king-of-trade-in-this-life",
+    "title": "I’m the King of Trade in This Life",
+    "series_url": "https://arenascan.com/manga/i-m-the-king-of-trade-in-this-life/",
+    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-17-02-01-42-1797516102319.webp",
+    "latest_chapter": 7.0,
+    "latest_chapter_title": "Chapter 7",
+    "latest_chapter_url": "https://arenascan.com/i-m-the-king-of-trade-in-this-life-chapter-7/",
+    "total_chapters": 8,
+    "first_seen": "2026-12-19T22:45:19Z"
+  },
+  {
     "id": "my-modern-dungeon-life-begins-with-gacha",
     "title": "My Modern Dungeon Life Begins with Gacha",
     "series_url": "https://arenascan.com/manga/my-modern-dungeon-life-begins-with-gacha/",
@@ -162,17 +151,6 @@
     "latest_chapter_title": "Chapter 8",
     "latest_chapter_url": "https://arenascan.com/my-basic-attacks-can-steal-everything-chapter-8/",
     "total_chapters": 8,
-    "first_seen": "2026-12-19T22:45:19Z"
-  },
-  {
-    "id": "i-m-the-king-of-trade-in-this-life",
-    "title": "I’m the King of Trade in This Life",
-    "series_url": "https://arenascan.com/manga/i-m-the-king-of-trade-in-this-life/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-12-17-02-01-42-1797516102319.webp",
-    "latest_chapter": 6.0,
-    "latest_chapter_title": "Chapter 6",
-    "latest_chapter_url": "https://arenascan.com/i-m-the-king-of-trade-in-this-life-chapter-6/",
-    "total_chapters": 7,
     "first_seen": "2026-12-19T22:45:19Z"
   },
   {
@@ -242,17 +220,6 @@
     "first_seen": "2026-12-12T05:04:16Z"
   },
   {
-    "id": "my-skill-bar-is-full-of-monsters",
-    "title": "My Skill Bar Is Full of Monsters",
-    "series_url": "https://arenascan.com/manga/my-skill-bar-is-full-of-monsters/",
-    "cover_url": "https://cdn.arenascan.com/arena-bucket/images/e766bca94523.webp",
-    "latest_chapter": 9.0,
-    "latest_chapter_title": "Chapter 9",
-    "latest_chapter_url": "https://arenascan.com/my-skill-bar-is-full-of-monsters-chapter-9/",
-    "total_chapters": 9,
-    "first_seen": "2026-12-10T19:13:03Z"
-  },
-  {
     "id": "the-executed-villainess-rewinds-time-to-take-her-revenge",
     "title": "The Executed Villainess Rewinds Time to Take Her Revenge",
     "series_url": "https://arenascan.com/manga/the-executed-villainess-rewinds-time-to-take-her-revenge/",
@@ -312,10 +279,10 @@
     "title": "Accidentally Summoned to Another World, I’ll Live a Peaceful Slow Life with the Goddess’s Blessing",
     "series_url": "https://arenascan.com/manga/accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing/",
     "cover_url": "https://cdn.arenascan.com/arena-bucket/images/2026-09-12-05-24-31-1789233871094.jpeg",
-    "latest_chapter": 4.0,
-    "latest_chapter_title": "Chapter 4",
-    "latest_chapter_url": "https://arenascan.com/accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing-chapter-4/",
-    "total_chapters": 4,
+    "latest_chapter": 5.0,
+    "latest_chapter_title": "Chapter 5",
+    "latest_chapter_url": "https://arenascan.com/accidentally-summoned-to-another-world-i-ll-live-a-peaceful-slow-life-with-the-goddess-s-blessing-chapter-5/",
+    "total_chapters": 5,
     "first_seen": "2026-12-02T13:33:09Z"
   }
 ]
